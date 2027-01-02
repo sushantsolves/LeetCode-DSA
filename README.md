@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/sushantsolves/LeetCode-DSA/tree/master/0035-search-insert-position) |
 | [0217-contains-duplicate](https://github.com/sushantsolves/LeetCode-DSA/tree/master/0217-contains-duplicate) |
 | [1672-richest-customer-wealth](https://github.com/sushantsolves/LeetCode-DSA/tree/master/1672-richest-customer-wealth) |
 ## Matrix
@@ -18,4 +19,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/sushantsolves/LeetCode-DSA/tree/master/0217-contains-duplicate) |
+## Binary Search
+|  |
+| ------- |
+| [0035-search-insert-position](https://github.com/sushantsolves/LeetCode-DSA/tree/master/0035-search-insert-position) |
 <!---LeetCode Topics End-->
